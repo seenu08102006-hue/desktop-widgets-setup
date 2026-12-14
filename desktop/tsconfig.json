@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "rootDir": "..",
+    "outDir": "../dist/main",
+    "strict": true
+  },
+  "include": [
+    "./*.ts",
+    "../shared",
+    "../src/content.ts"
+  ]
+}

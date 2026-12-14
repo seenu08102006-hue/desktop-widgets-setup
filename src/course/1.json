@@ -1,0 +1,233 @@
+[
+ [
+  "Python basics",
+  "Variables and types",
+  "A variable names a value. Input arrives as text, so convert numeric fields before adding them. Use f-strings to print mixed types.",
+  "Parse two seat counts and print their sum",
+  "“8”, “12” → 20; “0”, “3” → 3",
+  "Compare adding strings with adding integers in VS Code. Save both results.",
+  "Create a student-opportunities folder and a script that prints the available seats.",
+  "Why does adding two input strings join them?",
+  "Convert each count with int before adding."
+ ],
+ [
+  "Decisions and loops",
+  "Comparisons and branching",
+  "A condition selects a branch, while a loop repeats it. An inclusive cutoff uses >= so a score exactly at the threshold qualifies.",
+  "Count scores at or above 60",
+  "[59,60,80] → 2; [] → 0",
+  "Try three cutoff values on the same five scores and record where the result changes.",
+  "Write an eligibility filter for a scholarship list.",
+  "What happens to a score of 60 with a strict greater-than test?",
+  "Start with a zero counter outside the loop."
+ ],
+ [
+  "Python collections",
+  "Lists, sets and dictionaries",
+  "Lists retain order. A set tracks unique keys. A dictionary associates each key with a value, such as the number of listings per city.",
+  "Count listings per city",
+  "[Pune,Goa,Pune] → Pune 2, Goa 1; [] → {}",
+  "Compare total rows and unique cities. Explain which structure loses duplicate counts.",
+  "Summarize mock internship locations by city.",
+  "Why can a set lose information about demand?",
+  "Use a missing-key default of zero."
+ ],
+ [
+  "Functions",
+  "Parameters and return values",
+  "A function separates a rule from its inputs. Return a value so another function can reuse it. A default argument handles common cases.",
+  "Write eligible(score, cutoff=60)",
+  "eligible(60) → True; eligible(60,70) → False",
+  "Test a boundary, a failing score and a passing score. Save the three checks as assertions.",
+  "Move eligibility checks into a reusable function.",
+  "How does returning a value differ from printing it?",
+  "Compare inside the function and return a Boolean."
+ ],
+ [
+  "Modules",
+  "Imports and scope",
+  "A module is a Python file you can import. A main guard keeps command-line examples from running on import. Module-level names stay in their namespace.",
+  "Import a function that computes the application fee after a discount",
+  "100 at 20% → 80; 50 at 0% → 50",
+  "Split helpers.py and main.py. Import the helper twice and check that it prints nothing on import.",
+  "Separate the opportunity data from filtering logic.",
+  "Why put demo code under a main guard?",
+  "Pass the percentage as a parameter and divide it by 100."
+ ],
+ [
+  "Objects and errors",
+  "Classes and exceptions",
+  "A class bundles related fields and methods. Reject invalid construction with ValueError. Catch only the exceptions you understand at the input boundary.",
+  "Create a Listing class that rejects negative seats",
+  "3 seats → accepted; -1 → ValueError",
+  "Load three good rows and one invalid row. Record the rejected row without stopping the batch.",
+  "Represent each listing with a validated title and seat count.",
+  "Why is a specific exception safer than ignoring every error?",
+  "Validate the seats inside the constructor."
+ ],
+ [
+  "Review · Python",
+  "Objects and control flow",
+  "Trace one listing through parsing, validation and filtering. A small boundary test often explains a surprising result better than rereading a whole program.",
+  "Repair a filter that drops the exact cutoff",
+  "[60,59] → [60]; [61] → [61]",
+  "Revisit one failing assertion, explain its cause and take the weekly assessment. Leave spare time for rest.",
+  "Show a working filter and two saved tests.",
+  "Which object or function should own the eligibility rule?",
+  "Recheck the comparison operator first."
+ ],
+ [
+  "Reading files",
+  "JSON lines and file handling",
+  "A context manager closes a file even on failure. Parse JSONL one line at a time so one bad record can be isolated with its line number.",
+  "Count valid JSON lines while skipping malformed rows",
+  "{}, bad, {} → 2; bad → 0",
+  "Save a three-line file. Read it back and check that the malformed line is reported as line two.",
+  "Add an importer for local listings.",
+  "Why put the exception handler inside the loop?",
+  "Handle JSONDecodeError for just the current line."
+ ],
+ [
+  "Python environments",
+  "venv and dependencies",
+  "A virtual environment isolates a project's installed packages. The interpreter path tells you which environment is running. A requirements file documents dependencies.",
+  "Check whether Python is running inside a virtual environment",
+  "prefix differs from base_prefix → True; equal → False",
+  "Create a local .venv in a practice folder. Choose it in VS Code and compare interpreter paths.",
+  "Document how to run the importer with a clean environment.",
+  "What can go wrong if VS Code selects a different interpreter?",
+  "Compare sys.prefix with sys.base_prefix."
+ ],
+ [
+  "Git and GitHub",
+  "Staging and commits",
+  "A commit records a snapshot of staged changes. A remote is a separate copy of history. Inspect staged changes before publishing any local work.",
+  "Use Git to stage only README.md in a practice repository",
+  "README and notes changed → README staged; no edits → clean",
+  "Commit a sample README locally and inspect its one-line history. Explain how a remote would fit.",
+  "Create the project repository and ignore local environment files.",
+  "Why can a tracked file contain both staged and unstaged changes?",
+  "Inspect git status and git diff --staged."
+ ],
+ [
+  "Linux terminal",
+  "Paths, pipes and filters",
+  "An absolute path starts at the root. A relative path starts at the current directory. A pipe connects the output of one command to the input of the next.",
+  "Count lines containing the word open in a sample text stream",
+  "open,closed,open → 2; closed → 0",
+  "Trace a grep and wc pipeline on paper or in Git Bash. Compare its count with a Python loop.",
+  "Write a command reference for inspecting exported listings.",
+  "What does the second command in a pipe receive?",
+  "Filter matching lines before counting them."
+ ],
+ [
+  "Data structures",
+  "Big-O and lookup cost",
+  "Scanning a list can take n comparisons. A hash set usually supports constant-time membership. Building the set still costs time and space.",
+  "Find the first repeated listing ID in one pass",
+  "[4,2,4,2] → 4; [8,9] → None",
+  "Count comparisons for repeated searches in lists of 10 and 100 items. Compare with a set.",
+  "Prevent duplicate listing IDs in the importer.",
+  "When is building an index worth the extra memory?",
+  "Check the seen set before adding the current ID."
+ ],
+ [
+  "SQL and SQLite",
+  "Tables, filtering and parameters",
+  "A primary key identifies a row. A SELECT query filters records with WHERE. Pass values as bound parameters so data stays separate from SQL syntax.",
+  "Select the titles of open internships sorted by title",
+  "B open, A open, C closed → A,B; all closed → empty",
+  "Create an in-memory SQLite table with three rows. Run a parameterized status query twice.",
+  "Store the validated listings in a local database.",
+  "Why does ORDER BY matter for reproducible output?",
+  "Use a placeholder for the status and sort the title column."
+ ],
+ [
+  "Review · Data tools",
+  "SQL grouping and file checks",
+  "GROUP BY forms a group for each distinct key. COUNT(*) counts rows. Compare a grouped query against an independent count to catch missing records.",
+  "Group opportunities by city and count each group",
+  "Pune,Pune,Goa → Pune 2, Goa 1; empty → no rows",
+  "Compare SQL counts with your Python dictionary. Review one mistake and take the assessment.",
+  "Demonstrate your file-to-database workflow on five listings.",
+  "What could make the database count smaller than the file count?",
+  "Check unique IDs and rejected rows first."
+ ],
+ [
+  "Vectors",
+  "Coordinates and dot products",
+  "A vector is an ordered sequence of features. Its dot product with a weight vector multiplies matching positions and adds the products. Feature order matters.",
+  "Compute a dot product without NumPy",
+  "[1,2] and [3,4] → 11; [0,0] and [4,9] → 0",
+  "Represent three skills numerically and compare two students using the same weights.",
+  "Define a skill vector for ranking opportunities.",
+  "Why must coordinates use the same ordering?",
+  "Pair matching positions and sum their products."
+ ],
+ [
+  "Matrices",
+  "Shapes and multiplication",
+  "Rows can represent examples and columns can represent features. Multiplying an m by n matrix by an n-element vector produces one score per row.",
+  "Compute scores for two feature rows",
+  "[[1,2],[3,4]] times [2,1] → [4,10]; identity times [5,6] → [5,6]",
+  "Write down input and output shapes before checking with NumPy.",
+  "Calculate scores for a table of applicants.",
+  "Which matrix dimensions must agree for multiplication?",
+  "Take one dot product per row."
+ ],
+ [
+  "Descriptive statistics",
+  "Mean, median and variability",
+  "The mean uses all values and is sensitive to extremes. The median describes the middle position. Spread tells you how far values vary around a typical value.",
+  "Compute the median of a sorted or unsorted list",
+  "[3,1,100] → 3; [2,6] → 4",
+  "Add one extreme stipend to five values and compare the shift in mean and median.",
+  "Choose a summary statistic for stipends and justify it.",
+  "Which summary is less affected by a single extreme stipend?",
+  "Sort first and handle even lengths separately."
+ ],
+ [
+  "Probability",
+  "Events and conditional probability",
+  "An empirical probability is a favorable count divided by total trials. A conditional probability narrows the denominator to cases satisfying a condition.",
+  "Estimate the fraction of open listings among paid ones",
+  "3 open of 4 paid → 0.75; 0 paid → undefined",
+  "Simulate 100 coin tosses with a fixed seed. Compare the observed fraction with one half.",
+  "Measure how often a paid opportunity is still open.",
+  "Why does changing the condition change the denominator?",
+  "Count the eligible population before dividing."
+ ],
+ [
+  "Bayes' theorem",
+  "Base rates and posterior probability",
+  "Bayes updates a prior using evidence. A high true-positive rate can still produce many false alarms when the event is rare. Draw a count table first.",
+  "Calculate the chance a flagged listing is relevant",
+  "9 true flags and 11 false → 0.45; 4 and 0 → 1",
+  "Draw a 100-listing table with 10 relevant items. Flag nine relevant and eleven irrelevant items.",
+  "Explain why an alert alone cannot guarantee a good match.",
+  "How can a rare event produce mostly false alerts?",
+  "Divide true flags by all flags."
+ ],
+ [
+  "Gradient descent",
+  "Derivatives and learning rate",
+  "The derivative gives a local slope. Move opposite the gradient to reduce a loss. Too large a step can overshoot the minimum.",
+  "Take one gradient step for loss x squared",
+  "x=4, rate=0.1 → 3.2; x=0, rate=0.5 → 0",
+  "Trace five steps with two learning rates and plot the loss by step.",
+  "Tune one weight in a simple stipend estimate.",
+  "What does a negative slope imply for the direction of the next step?",
+  "The derivative of x squared is twice x."
+ ],
+ [
+  "Review · NumPy",
+  "Arrays and broadcasting",
+  "Broadcasting aligns dimensions from the right. Equal dimensions or a size of one can expand together. Check the resulting shape before trusting a calculation.",
+  "Subtract column means from a two-row array",
+  "[[1,2],[3,4]] → [[-1,-1],[1,1]]; [[3,8]] → [[0,0]]",
+  "Check the centered column means. Revisit one probability mistake and do the weekly quiz.",
+  "Deliver a notebook of vector, probability and gradient examples.",
+  "Why does subtracting a row vector affect every row?",
+  "Use an axis that reduces the rows."
+ ]
+]

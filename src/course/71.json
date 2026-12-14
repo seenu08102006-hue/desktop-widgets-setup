@@ -1,0 +1,222 @@
+[
+ [
+  "Language models",
+  "Tokens and context windows",
+  "An autoregressive model predicts a distribution over the next token. A finite context window must fit instructions, retrieved text and the planned response. Reserve room for output.",
+  "Calculate the remaining context after a prompt and output reserve",
+  "4096 minus 1500 and 512 → 2084; 100 minus 80 and 30 → overflow",
+  "Budget a prompt for two listings and an answer using estimated token counts.",
+  "Set the student assistant's maximum context budget.",
+  "Why can a fluent completion still be factually incorrect?",
+  "Check the total against the limit before subtracting."
+ ],
+ [
+  "Prompt engineering",
+  "Zero-shot and few-shot prompts",
+  "Zero-shot prompts state the task. Few-shot prompts add examples showing the expected behavior. Hold evaluation inputs fixed when comparing them.",
+  "Build a prompt with an optional example block",
+  "0 examples → instruction and input; 2 examples → two demonstrations before input",
+  "Compare both versions on three mock listings. Count exact category matches.",
+  "Create a reusable prompt for extracting opportunity categories.",
+  "How might examples bias the output distribution?",
+  "Join instruction, examples and query in that order."
+ ],
+ [
+  "Model requests",
+  "System prompts and LLM APIs",
+  "A system instruction defines the intended behavior. A request separates instructions from user content. Test with mock responses so the client works without a paid key.",
+  "Extract a response text field from a mock API reply",
+  "text=Goa → Goa; missing text → no answer",
+  "Write a mock client with one normal response and one empty response. Inspect the fallback.",
+  "Define the assistant's role and an evidence-only answering rule.",
+  "Why separate stable instructions from user input?",
+  "Check the response shape before reading a field."
+ ],
+ [
+  "Structured output",
+  "JSON schemas and validation",
+  "A schema defines required fields and types. Parsing confirms syntax while validation checks meaning and constraints. Treat missing dates explicitly.",
+  "Validate title as a string and seats as a nonnegative integer",
+  "title=AI seats=2 → pass; seats=-1 → fail",
+  "Prepare one valid record, one missing field and one invalid type. Record the validation errors.",
+  "Specify a consistent opportunity response format.",
+  "Can valid JSON still violate your application rules?",
+  "Check both the field type and its allowed range."
+ ],
+ [
+  "Function calling",
+  "Tool arguments and dispatch",
+  "A function call is a proposal containing a name and arguments. Your program validates it and chooses an allowed function. Return the result to the model only after checking it.",
+  "Dispatch only the lookup_city mock tool",
+  "lookup_city(17) → Pune; unknown(17) → rejected",
+  "Use a mock tool registry with a valid and an unknown call. Trace the inputs and result.",
+  "Add a read-only listing lookup to the assistant.",
+  "Why should available tools be explicitly listed?",
+  "Use a dictionary of approved functions."
+ ],
+ [
+  "LLM evaluation",
+  "Exact match and error categories",
+  "Compare model outputs against labeled examples. Exact match is useful for structured fields. For prose, define a human rubric and inspect errors rather than relying on a single score.",
+  "Compute exact match over normalized city names",
+  "Pune,Goa vs pune,Delhi → 0.5; AI vs ai → 1",
+  "Score ten examples and classify failures as missing, incorrect or unsupported.",
+  "Save a small evaluation set for the assistant.",
+  "When can two different strings be equally correct?",
+  "Apply the same case and whitespace normalization to both sides."
+ ],
+ [
+  "Review · Generation",
+  "Prompt comparison and cost",
+  "Quality and token use must be measured on the same inputs. A shorter prompt helps only if the output still meets the required standard. Use recorded examples for an offline review.",
+  "Choose the shorter prompt meeting 90% accuracy",
+  "A 95% 200 tokens, B 90% 120 → B; both 80% → neither",
+  "Review one unsupported answer, compare two prompt versions and finish the quiz.",
+  "Freeze the best prompt and its test results.",
+  "Why keep evaluation cases separate from prompt examples?",
+  "Filter by accuracy before comparing token counts."
+ ],
+ [
+  "Document ingestion",
+  "Loading and chunking",
+  "Retrieve from small pieces of source text. Overlap preserves boundary context. Store the source ID and offset so an answer can point to its evidence.",
+  "Split words into windows of three with one word of overlap",
+  "A B C D E → ABC, CDE; A B → AB",
+  "Split two opportunity notices and check whether their deadlines survive across boundaries.",
+  "Create a chunk collection with original source IDs.",
+  "What is the storage cost of increasing overlap?",
+  "Advance by window size minus overlap."
+ ],
+ [
+  "Semantic retrieval",
+  "Embeddings and top k",
+  "Encode the query and chunks with a compatible embedding model. Rank by similarity and inspect the highest scoring results. Similarity alone is not proof of relevance.",
+  "Return the two highest scoring document IDs",
+  "A .2 B .9 C .7 → B,C; only A .1 → A",
+  "Compare keyword search and semantic retrieval on a paraphrased query.",
+  "Implement a top-k retriever for your chunk collection.",
+  "Why must the query encoder match the stored index?",
+  "Sort scores descending and take at most k."
+ ],
+ [
+  "Vector databases",
+  "Chroma collections and metadata",
+  "A vector database stores embeddings with IDs and metadata. A filter restricts candidates before ranking. Stable IDs avoid adding the same chunk twice.",
+  "Filter search candidates to a requested city",
+  "A Pune B Goa C Pune → A,C for Pune; Delhi → empty",
+  "Index five sample chunks in a local collection or mimic it with a dictionary. Update one ID twice.",
+  "Save a persistent Chroma collection and a sample query.",
+  "What metadata would prevent expired listings from appearing?",
+  "Apply the city condition before selecting matches."
+ ],
+ [
+  "Retrieval-augmented generation",
+  "Grounded answers and citations",
+  "RAG retrieves evidence before composing the answer. Include source labels in the prompt and verify each factual claim. When evidence is missing, say what is unknown.",
+  "Build an answer from a dated source or abstain",
+  "A says closes 10 May → 10 May [A]; no date → unknown",
+  "Try an answerable and an unanswerable deadline question. Verify each cited sentence.",
+  "Connect the retriever to a grounded answer formatter.",
+  "How can a correct citation ID still support a wrong answer?",
+  "Return unknown when no matching text exists."
+ ],
+ [
+  "Retrieval evaluation",
+  "Recall and hallucination checks",
+  "Recall at k measures the fraction of known relevant items retrieved. Inspect retrieval separately from generation to find where unsupported answers originate.",
+  "Calculate recall at three",
+  "relevant A,C and returned B,C,D → 0.5; returned A,C,B → 1",
+  "Score five queries and note whether each failure began in retrieval or generation.",
+  "Add a regression case for a previously invented deadline.",
+  "Why might perfect recall fail to guarantee a correct answer?",
+  "Count the intersection and divide by all relevant IDs."
+ ],
+ [
+  "Tool-using agents",
+  "Planning and bounded workflows",
+  "An agent chooses actions based on state and observations. Give tools narrow inputs and limit the number of calls. A missing result should stop a dependent action.",
+  "Implement a two-step mock lookup with a call budget",
+  "known ID, budget 2 → fetch then format; budget 0 → stop",
+  "Trace a valid lookup, an unknown ID and a budget limit. Verify no unnecessary actions run.",
+  "Add an agent path that checks a listing before explaining eligibility.",
+  "How do you stop a workflow that repeats the same action?",
+  "Decrement the budget before each call."
+ ],
+ [
+  "Review · RAG",
+  "Evidence quality and failure analysis",
+  "Separate the user question, selected evidence and final answer. Check whether citations support the response and record abstentions. Use the same questions across versions.",
+  "Compute the fraction of fully supported answers",
+  "4 supported out of 5 → 0.8; 0 out of 3 → 0",
+  "Review five saved traces and one failed query. Finish the weekly assessment.",
+  "Deliver a RAG demo with sources, an unknown case and an evaluation table.",
+  "Why should an unanswered question sometimes be counted as correct?",
+  "Compare each claim with its source text."
+ ],
+ [
+  "FastAPI service",
+  "Request and response models",
+  "A typed API contract separates input validation from retrieval. Return a stable answer and source list. A health route checks that the service can respond.",
+  "Validate a question before calling the assistant",
+  "“Python roles” → accepted; whitespace only → rejected",
+  "Test one valid and one empty POST /ask using a mock backend.",
+  "Expose the student assistant through a local FastAPI endpoint.",
+  "Why should invalid input fail before a model request?",
+  "Strip whitespace before checking length."
+ ],
+ [
+  "Database integration",
+  "SQLite and API state",
+  "Use a transaction to keep related changes consistent. Keep source IDs stable when updating records. Return a clear result when a query matches nothing.",
+  "Retrieve a listing by primary key",
+  "ID 7 stored as AI Lab → AI Lab; ID 8 missing → not found",
+  "Integrate a temporary SQLite database with two listings and a read-only lookup route.",
+  "Connect stored listings and the retrieval service.",
+  "What should happen if one write in a transaction fails?",
+  "Use a bound key in a SELECT query."
+ ],
+ [
+  "API testing",
+  "Pytest fixtures and failures",
+  "A fixture supplies controlled data. Replace model calls with deterministic responses. Check status, payload and citations in both happy and failure paths.",
+  "Write an assertion for an answer with sources",
+  "answer plus [A] → pass; factual answer with [] → fail",
+  "Run tests for success, empty input, no evidence and service failure. Record failures.",
+  "Add a repeatable pytest suite for the assistant.",
+  "Why avoid live model calls in unit tests?",
+  "Assert the response structure before the values."
+ ],
+ [
+  "Configuration and logs",
+  "Environment variables and errors",
+  "Keep credentials outside source code. Use mock mode without a key. Log a request ID, elapsed time and outcome while omitting sensitive content. Handle expected failures explicitly.",
+  "Return a safe log entry from a simulated request",
+  "id=7 status=200 key=dummy → id and status only; key missing → same shape",
+  "Use a fake test value, simulate a timeout and inspect the resulting log for accidental disclosure.",
+  "Add configuration checks, error responses and a sanitized log.",
+  "Which fields help diagnose an error without exposing user text?",
+  "Construct the output from an allowlist of log fields."
+ ],
+ [
+  "Docker deployment",
+  "Containers and monitoring",
+  "A container packages the application and its runtime dependencies. Bind a practice service to localhost. Monitor health, latency and the fraction of failed requests after a release.",
+  "Compute the error rate from recorded statuses",
+  "200,503,200,200 → 25%; 200,200 → 0%",
+  "Draft a Dockerfile. Run a local health check or trace it with a mock service. Compare latency before and after.",
+  "Write deployment steps, a health probe and a rollback checklist.",
+  "How can a healthy process still serve poor answers?",
+  "Count failure responses and divide by requests."
+ ],
+ [
+  "Final presentation",
+  "GitHub portfolio and release",
+  "A reproducible demo connects a user problem to a tested solution. Explain the data source, retrieval path, failure cases and limits. Share only content you have permission to publish.",
+  "Check a release manifest for missing required items",
+  "README,tests,demo → ready; README,demo → tests missing",
+  "Rehearse a 90-second demo of one matched opportunity and one unknown answer. Run the final assessment.",
+  "Deliver the Student Opportunity AI Assistant with setup, results and a portfolio-ready README.",
+  "Which evidence would let a reviewer reproduce your most important claim?",
+  "Compare the required item set with your manifest."
+ ]
+]

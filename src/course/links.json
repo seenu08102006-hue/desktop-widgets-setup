@@ -1,0 +1,632 @@
+[
+ [
+  "https://docs.python.org/3/tutorial/introduction.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://exercism.org/tracks/python/exercises/hello-world"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/controlflow.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://www.kaggle.com/learn/python"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/datastructures.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://www.kaggle.com/learn/python"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/controlflow.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://www.kaggle.com/learn/python"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/modules.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://exercism.org/tracks/python/exercises/currency-exchange",
+  "https://www.kaggle.com/learn/python"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/errors.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://www.kaggle.com/learn/python"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/classes.html",
+  "12 Beginner Python Projects - Coding Course",
+  "https://www.youtube.com/watch?v=8ext9G7xspg",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://www.kaggle.com/learn/python"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/inputoutput.html",
+  "Learn Python - Full Course for Beginners [Tutorial]",
+  "https://www.youtube.com/watch?v=rfscVS0vtbw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://docs.python.org/3/library/json.html"
+ ],
+ [
+  "https://docs.python.org/3/tutorial/venv.html",
+  "Python Tutorial: VENV (Windows) - How to Use Virtual Environments with the Built-In venv Module",
+  "https://www.youtube.com/watch?v=APOPm01BVrk",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://docs.python.org/3/library/venv.html"
+ ],
+ [
+  "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+  "Git and GitHub for Beginners - Crash Course",
+  "https://www.youtube.com/watch?v=RGOj5yH7evk",
+  "https://learngitbranching.js.org/",
+  "https://github.com/skills/introduction-to-github"
+ ],
+ [
+  "https://ubuntu.com/tutorials/command-line-for-beginners",
+  "Command Line Basics for Beginners - Full Course",
+  "https://www.youtube.com/watch?v=mABpAI-pCw0",
+  "https://www.learnshell.org/en/Pipelines",
+  "https://www.learnshell.org/en/Basic_String_Operations"
+ ],
+ [
+  "https://docs.python.org/3/library/collections.html",
+  "Data Structures and Algorithms in Python - Full Course for Beginners",
+  "https://www.youtube.com/watch?v=pkYVOmU3MgA",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://docs.python.org/3/tutorial/datastructures.html"
+ ],
+ [
+  "https://docs.python.org/3/library/sqlite3.html",
+  "SQL Tutorial for Beginners (and Technical Interview Questions Solved)",
+  "https://www.youtube.com/watch?v=-fW2X7fh7Yg",
+  "https://sqlbolt.com/lesson/filtering_sorting_query_results",
+  "https://www.programiz.com/sql/online-compiler/"
+ ],
+ [
+  "https://www.sqlite.org/lang_select.html",
+  "SQL Tutorial for Beginners (and Technical Interview Questions Solved)",
+  "https://www.youtube.com/watch?v=-fW2X7fh7Yg",
+  "https://sqlbolt.com/lesson/select_queries_with_aggregates",
+  "https://www.programiz.com/sql/online-compiler/"
+ ],
+ [
+  "https://numpy.org/doc/stable/user/absolute_beginners.html",
+  "Vectors | Chapter 1, Essence of linear algebra",
+  "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+  "https://colab.research.google.com/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://numpy.org/doc/stable/reference/generated/numpy.matmul.html",
+  "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+  "https://www.youtube.com/watch?v=kYB8IZa5AuE",
+  "https://colab.research.google.com/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://docs.python.org/3/library/statistics.html",
+  "Statistics - A Full University Course on Data Science Basics",
+  "https://www.youtube.com/watch?v=xxpc-HPKN28",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://docs.python.org/3/library/random.html",
+  "Statistics - A Full University Course on Data Science Basics",
+  "https://www.youtube.com/watch?v=xxpc-HPKN28",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://www.khanacademy.org/math/statistics-probability",
+  "Bayes theorem, the geometry of changing beliefs",
+  "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+  "Gradient Descent, Step-by-Step",
+  "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+  "Data Analysis with Python Course - Numpy, Pandas, Data Visualization",
+  "https://www.youtube.com/watch?v=GPVsHOlRBBI",
+  "https://colab.research.google.com/",
+  "https://numpy.org/learn/"
+ ],
+ [
+  "https://pandas.pydata.org/docs/user_guide/10min.html",
+  "Data Analysis with Python Course - Numpy, Pandas, Data Visualization",
+  "https://www.youtube.com/watch?v=GPVsHOlRBBI",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+  "Data Analysis with Python Course - Numpy, Pandas, Data Visualization",
+  "https://www.youtube.com/watch?v=GPVsHOlRBBI",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://pandas.pydata.org/docs/user_guide/merging.html",
+  "Data Analysis with Python Course - Numpy, Pandas, Data Visualization",
+  "https://www.youtube.com/watch?v=GPVsHOlRBBI",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://pandas.pydata.org/docs/user_guide/groupby.html",
+  "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+  "https://www.youtube.com/watch?v=r-uOLxNrNk8",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://matplotlib.org/stable/tutorials/pyplot.html",
+  "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+  "https://www.youtube.com/watch?v=r-uOLxNrNk8",
+  "https://www.kaggle.com/learn/data-visualization",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://scikit-learn.org/stable/common_pitfalls.html",
+  "Train-Test Split in Pandas and scikit-learn (Avoid Data Leakage) | Pandas Course #53",
+  "https://www.youtube.com/watch?v=HxhCuWqVwPw",
+  "https://www.kaggle.com/learn/intro-to-machine-learning",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://pandas.pydata.org/docs/user_guide/visualization.html",
+  "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+  "https://www.youtube.com/watch?v=r-uOLxNrNk8",
+  "https://www.kaggle.com/learn/data-visualization",
+  "https://www.kaggle.com/learn/pandas"
+ ],
+ [
+  "https://developers.google.com/machine-learning/intro-to-ml/supervised",
+  "A Gentle Introduction to Machine Learning",
+  "https://www.youtube.com/watch?v=Gv9_4yMHFhI",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html",
+  "Linear Regression, Clearly Explained!!!",
+  "https://www.youtube.com/watch?v=7ArmBVF2dCs",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html",
+  "The Essence of Linear Regression!!!",
+  "https://www.youtube.com/watch?v=aFDOzpTeg0s",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://developers.google.com/machine-learning/crash-course/logistic-regression/sigmoid-function",
+  "Logistic Regression Details Pt1: Coefficients",
+  "https://www.youtube.com/watch?v=vN5cNN2-HWE",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html",
+  "StatQuest: K-nearest neighbors, Clearly Explained",
+  "https://www.youtube.com/watch?v=HVXime0nQeI",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/naive_bayes.html",
+  "Naive Bayes, Clearly Explained!!!",
+  "https://www.youtube.com/watch?v=O2L2Uv9pdDA",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+  "Machine Learning Fundamentals: The Confusion Matrix",
+  "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intro-to-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html",
+  "Machine Learning with Python and Scikit-Learn – Full Course",
+  "https://www.youtube.com/watch?v=hDKCxebp88A",
+  "https://www.kaggle.com/learn/intermediate-machine-learning",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/tree.html",
+  "Machine Learning with Python and Scikit-Learn – Full Course",
+  "https://www.youtube.com/watch?v=hDKCxebp88A",
+  "https://www.kaggle.com/learn/intro-to-machine-learning",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html",
+  "StatQuest: Random Forests Part 1 - Building, Using and Evaluating",
+  "https://www.youtube.com/watch?v=J4Wdy0Wc_xQ",
+  "https://www.kaggle.com/learn/intro-to-machine-learning",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/svm.html",
+  "Support Vector Machines (SVM): Concepts and Code",
+  "https://www.youtube.com/watch?v=Xl-yulnYZmI",
+  "https://colab.research.google.com/",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html",
+  "StatQuest: K-means clustering",
+  "https://www.youtube.com/watch?v=4b5d3muPQmA",
+  "https://colab.research.google.com/",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html",
+  "StatQuest: Principal Component Analysis (PCA), Step-by-Step",
+  "https://www.youtube.com/watch?v=FgakZw6K1QQ",
+  "https://colab.research.google.com/",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+  "Machine Learning Fundamentals: Bias and Variance",
+  "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+  "https://colab.research.google.com/",
+  "https://scikit-learn.org/stable/auto_examples/index.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/cross_validation.html",
+  "Machine Learning Fundamentals: Cross Validation",
+  "https://www.youtube.com/watch?v=fSytzGwwBVw",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intermediate-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html",
+  "Machine Learning with Python and Scikit-Learn – Full Course",
+  "https://www.youtube.com/watch?v=hDKCxebp88A",
+  "https://colab.research.google.com/",
+  "https://scikit-learn.org/stable/auto_examples/model_selection/plot_grid_search_digits.html"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.compose.ColumnTransformer.html",
+  "Scikit-learn Tutorial #7: ColumnTransformer",
+  "https://www.youtube.com/watch?v=Q0cH85HHvag",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intermediate-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/classification_threshold.html",
+  "ROC and AUC, Clearly Explained!",
+  "https://www.youtube.com/watch?v=4jRBRDbJemM",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intermediate-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html",
+  "Machine Learning Fundamentals: The Confusion Matrix",
+  "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intermediate-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/model_persistence.html",
+  "Machine Learning with Python and Scikit-Learn – Full Course",
+  "https://www.youtube.com/watch?v=hDKCxebp88A",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intermediate-machine-learning"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html",
+  "Machine Learning for Everybody – Full Course",
+  "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+  "https://colab.research.google.com/",
+  "https://www.kaggle.com/learn/intermediate-machine-learning"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html",
+  "But what is a neural network? | Deep learning chapter 1",
+  "https://www.youtube.com/watch?v=aircAruvnKk",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html",
+  "PyTorch for Deep Learning & Machine Learning – Full Course",
+  "https://www.youtube.com/watch?v=V_xro1bcAuA",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/docs/stable/generated/torch.nn.Linear.html",
+  "PyTorch for Deep Learning - Full Course / Tutorial",
+  "https://www.youtube.com/watch?v=GIsg-ZUy0MY",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://developers.google.com/machine-learning/crash-course/neural-networks/activation-functions",
+  "But what is a neural network? | Deep learning chapter 1",
+  "https://www.youtube.com/watch?v=aircAruvnKk",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html",
+  "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+  "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html",
+  "Backpropagation, intuitively | Deep Learning Chapter 3",
+  "https://www.youtube.com/watch?v=Ilg3gGewQ5U",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+  "But what is a neural network? | Deep learning chapter 1",
+  "https://www.youtube.com/watch?v=aircAruvnKk",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html",
+  "PyTorch for Deep Learning & Machine Learning – Full Course",
+  "https://www.youtube.com/watch?v=V_xro1bcAuA",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
+  "PyTorch for Deep Learning & Machine Learning – Full Course",
+  "https://www.youtube.com/watch?v=V_xro1bcAuA",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/docs/stable/optim.html",
+  "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+  "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html",
+  "PyTorch for Deep Learning - Full Course / Tutorial",
+  "https://www.youtube.com/watch?v=GIsg-ZUy0MY",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+  "Tutorial 6 : Transfer Learning with PyTorch",
+  "https://www.youtube.com/watch?v=ETJG9mmeL5k",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html",
+  "PyTorch for Deep Learning & Machine Learning – Full Course",
+  "https://www.youtube.com/watch?v=V_xro1bcAuA",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html",
+  "PyTorch for Deep Learning - Full Course / Tutorial",
+  "https://www.youtube.com/watch?v=GIsg-ZUy0MY",
+  "https://colab.research.google.com/",
+  "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+ ],
+ [
+  "https://www.nltk.org/book/ch03.html",
+  "NLP in Python Crash Course Part #1 | Tokenization, Regular Expressions, Text Preprocessing & More",
+  "https://www.youtube.com/watch?v=aijeWvQv6lE",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html",
+  "NLP Lecture 8A: Bag of Words (BoW) and TF-IDF",
+  "https://www.youtube.com/watch?v=8-DinnWAdtc",
+  "https://colab.research.google.com/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html",
+  "Text Representation | NLP Lecture 4 | Bag of Words | Tf-Idf | N-grams, Bi-grams and Uni-grams",
+  "https://www.youtube.com/watch?v=vo6gQz5lYRI",
+  "https://colab.research.google.com/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html",
+  "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+  "https://www.youtube.com/watch?v=wjZofJX0v4M",
+  "https://colab.research.google.com/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://huggingface.co/learn/llm-course/chapter2/4",
+  "Deep Dive into LLMs like ChatGPT",
+  "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+  "https://colab.research.google.com/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://huggingface.co/learn/llm-course/chapter1/4",
+  "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+  "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+  "https://colab.research.google.com/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://huggingface.co/learn/llm-course/chapter2/2",
+  "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+  "https://www.youtube.com/watch?v=wjZofJX0v4M",
+  "https://colab.research.google.com/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://huggingface.co/learn/llm-course/chapter1/3",
+  "[1hr Talk] Intro to Large Language Models",
+  "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+  "https://colab.research.google.com/",
+  "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+ ],
+ [
+  "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+  "GenAI Essentials – Full Course for Beginners",
+  "https://www.youtube.com/watch?v=nJ25yl34Uqw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://ai.google.dev/gemini-api/docs/text-generation"
+ ],
+ [
+  "https://ai.google.dev/gemini-api/docs/text-generation",
+  "Deep Dive into LLMs like ChatGPT",
+  "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://ai.google.dev/gemini-api/docs/structured-output"
+ ],
+ [
+  "https://ai.google.dev/gemini-api/docs/structured-output",
+  "GenAI Essentials – Full Course for Beginners",
+  "https://www.youtube.com/watch?v=nJ25yl34Uqw",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://ai.google.dev/gemini-api/docs/function-calling"
+ ],
+ [
+  "https://ai.google.dev/gemini-api/docs/function-calling",
+  "Function calling with the Gemini API",
+  "https://www.youtube.com/watch?v=mVXrdvXplj0",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://huggingface.co/docs/evaluate/a_quick_tour"
+ ],
+ [
+  "https://huggingface.co/docs/evaluate/a_quick_tour",
+  "Cheuk Ting Ho - Do you know how well your model is doing? Evaluate your LLMs | Pydata London 26",
+  "https://www.youtube.com/watch?v=IC1mtUXdXdI",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://ai.google.dev/gemini-api/docs/tokens"
+ ],
+ [
+  "https://ai.google.dev/gemini-api/docs/tokens",
+  "[1hr Talk] Intro to Large Language Models",
+  "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://huggingface.co/learn/llm-course/chapter1/3"
+ ],
+ [
+  "https://docs.langchain.com/oss/python/integrations/splitters/recursive_text_splitter",
+  "Local Retrieval Augmented Generation (RAG) from Scratch (step by step tutorial)",
+  "https://www.youtube.com/watch?v=qN_2fnOPY-M",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html",
+  "Local Retrieval Augmented Generation (RAG) from Scratch (step by step tutorial)",
+  "https://www.youtube.com/watch?v=qN_2fnOPY-M",
+  "https://colab.research.google.com/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://docs.trychroma.com/docs/overview/getting-started",
+  "ChromaDB Crash Course - Intro to Vector Databases",
+  "https://www.youtube.com/watch?v=god8Pox1laE",
+  "https://colab.research.google.com/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://docs.langchain.com/oss/python/langchain/rag",
+  "Local Retrieval Augmented Generation (RAG) from Scratch (step by step tutorial)",
+  "https://www.youtube.com/watch?v=qN_2fnOPY-M",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://weaviate.io/blog/retrieval-evaluation-metrics",
+  "Cheuk Ting Ho - Do you know how well your model is doing? Evaluate your LLMs | Pydata London 26",
+  "https://www.youtube.com/watch?v=IC1mtUXdXdI",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://docs.langchain.com/oss/python/langchain/tools",
+  "OpenAI Agents SDK Crash Course (with Hugging Face Models)",
+  "https://www.youtube.com/watch?v=kKc0FwiuRg8",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://docs.ragas.io/en/stable/getstarted/rag_eval/",
+  "Local Retrieval Augmented Generation (RAG) from Scratch (step by step tutorial)",
+  "https://www.youtube.com/watch?v=qN_2fnOPY-M",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://qdrant.tech/documentation/quickstart/"
+ ],
+ [
+  "https://fastapi.tiangolo.com/tutorial/body/",
+  "API integration Course – Modern Python with FastAPI",
+  "https://www.youtube.com/watch?v=rkPIftzu1pQ",
+  "https://colab.research.google.com/",
+  "https://fastapi.tiangolo.com/tutorial/"
+ ],
+ [
+  "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+  "Python API Development - Comprehensive Course for Beginners",
+  "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+  "https://colab.research.google.com/",
+  "https://fastapi.tiangolo.com/tutorial/"
+ ],
+ [
+  "https://fastapi.tiangolo.com/tutorial/testing/",
+  "Python API Development - Comprehensive Course for Beginners",
+  "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://docs.pytest.org/en/stable/getting-started.html"
+ ],
+ [
+  "https://fastapi.tiangolo.com/advanced/settings/",
+  "Python API Development - Comprehensive Course for Beginners",
+  "https://www.youtube.com/watch?v=0sOvCWFmrtA",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://fastapi.tiangolo.com/tutorial/"
+ ],
+ [
+  "https://fastapi.tiangolo.com/deployment/docker/",
+  "Learn Docker – Full DevOps Course for Deploying Containerized Apps",
+  "https://www.youtube.com/watch?v=rjjES5IsPdg",
+  "https://docs.docker.com/get-started/",
+  "https://fastapi.tiangolo.com/tutorial/"
+ ],
+ [
+  "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+  "How to Create Your First README.md on GitHub (Step by Step)",
+  "https://www.youtube.com/watch?v=UAvJ905nsZ8",
+  "https://www.programiz.com/python-programming/online-compiler/",
+  "https://fastapi.tiangolo.com/tutorial/"
+ ]
+]

@@ -1,0 +1,57 @@
+{
+  "name": "ai-engineering-study",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Local 90-day learning desk for AI engineering",
+  "author": "Study Desk",
+  "main": "dist/main/desktop/main.js",
+  "scripts": {
+    "dev": "npm run build && electron .",
+    "start": "electron .",
+    "build": "tsc -p tsconfig.json && vite build --configLoader native && tsc -p desktop/tsconfig.json && node mobile/bundle.mjs",
+    "check": "node tests/verify.cjs && node tests/assistant.cjs && node tests/mobile.cjs",
+    "pack": "npm run build && electron-builder --win dir --x64",
+    "installer": "npm run build && electron-builder --win nsis --x64",
+    "test": "npm run build && npm run check && electron . --self-test && electron . --self-test --restore-check"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "electron": "45.7.0",
+    "electron-builder": "^26.0.12",
+    "lucide-react": "^1.91.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0"
+  },
+  "build": {
+    "appId": "local.study.community",
+    "productName": "Community Study Desk",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/main/**/*",
+      "dist/ui/**/*",
+      "dist/mobile/index.html",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/desk.ico",
+      "signAndEditExecutable": false,
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": false
+    },
+    "electronDist": "node_modules/electron/dist"
+  }
+}

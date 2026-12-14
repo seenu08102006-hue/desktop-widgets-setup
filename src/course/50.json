@@ -1,0 +1,233 @@
+[
+ [
+  "Neural networks",
+  "Neurons and layers",
+  "A neuron combines weighted inputs with a bias. Stacking nonlinear layers lets the model learn complex patterns. Output units correspond to the prediction task.",
+  "Calculate the weighted sum with bias",
+  "x=[1,3], w=[2,4], b=1 → 15; zero inputs → 1",
+  "Draw a network with four inputs, three hidden units and two outputs. Label each connection shape.",
+  "Choose two image classes and define their labels.",
+  "What does a bias change when all input features are zero?",
+  "Start with a dot product."
+ ],
+ [
+  "PyTorch tensors",
+  "Shape and dtype",
+  "A tensor stores numbers in one or more dimensions. Reshaping preserves element count. Numeric type influences both memory and supported operations.",
+  "Reshape a flat sequence into rows of three",
+  "[1,2,3,4,5,6] → [[1,2,3],[4,5,6]]; [1,2] → invalid",
+  "Create a small grayscale image tensor and inspect its shape and type before and after flattening.",
+  "Record image dimensions and input type.",
+  "Why is the batch dimension separate from the channel dimension?",
+  "Check divisibility before reshaping."
+ ],
+ [
+  "Forward propagation",
+  "Linear layers and shapes",
+  "A dense layer maps every input feature to every output through learned weights. A batch keeps its first dimension while the last feature dimension changes.",
+  "Count weights and biases of a dense layer",
+  "4 inputs,3 outputs → 15; 2 inputs,1 output → 3",
+  "Feed a batch of five vectors through two linear layers. Record every intermediate shape.",
+  "Build a small image classifier with a flatten step.",
+  "How does batch size affect parameter count?",
+  "Each output gets one bias and one weight per input."
+ ],
+ [
+  "Activations",
+  "ReLU and nonlinearity",
+  "ReLU maps negative values to zero and passes positive ones through. Without nonlinearities, stacked affine layers collapse to one affine map.",
+  "Apply ReLU element by element",
+  "[-3,0,4] → [0,0,4]; [-2,-1] → [0,0]",
+  "Plot ReLU and sigmoid for inputs from minus five to five. Compare their gradients away from zero.",
+  "Insert an activation after each hidden layer.",
+  "What happens to the gradient for negative ReLU inputs?",
+  "Use the larger of zero and each value."
+ ],
+ [
+  "Training loss",
+  "Logits and cross-entropy",
+  "A logit is an unnormalized score. Cross-entropy penalizes low probability on the true class. PyTorch's class-index cross-entropy expects raw logits and integer labels.",
+  "Return the predicted class index for a score vector",
+  "[2,5,1] → 1; [4,3] → 0",
+  "Compare loss on a correct confident example and a confident mistake.",
+  "Check that the final layer emits one logit per class.",
+  "Why can two equally accurate classifiers have different losses?",
+  "Find the position of the maximum score."
+ ],
+ [
+  "Backpropagation",
+  "Chain rule and autograd",
+  "Backpropagation applies the chain rule from loss to parameters. Autograd records operations on tensors requiring gradients. Gradients accumulate across backward calls.",
+  "Find the gradient of (2x + 1) squared",
+  "x=1 → 12; x=0 → 4",
+  "Calculate derivatives by hand and compare them with backward() for three inputs.",
+  "Verify that model parameters receive gradients.",
+  "What happens when old gradients are left in place?",
+  "Differentiate the square and multiply by the inner derivative."
+ ],
+ [
+  "Review · Networks",
+  "Tracing tensor shapes",
+  "Follow an example through flattening, a dense layer, activation and a loss. A shape check at each stage locates mismatches before training.",
+  "Calculate the flattened feature count per image",
+  "1×28×28 → 784; 3×32×32 → 3072",
+  "Explain your network diagram from memory and take the assessment. Keep the remaining session light.",
+  "Show one forward and backward pass on a tiny batch.",
+  "Where should the batch dimension be preserved?",
+  "Multiply channels, height and width."
+ ],
+ [
+  "DataLoaders",
+  "Datasets and batches",
+  "A dataset provides individual examples. A loader groups them into batches. Shuffle training examples and keep evaluation order predictable for debugging.",
+  "Count batches when the final partial batch is kept",
+  "10 samples, size 4 → 3; 8 samples, size 4 → 2",
+  "Inspect two batches and match image shapes to their labels.",
+  "Create training and validation loaders for a small sample.",
+  "Why might the final batch have a different shape?",
+  "Round the division upward."
+ ],
+ [
+  "Training loop",
+  "Epochs and updates",
+  "For each batch clear gradients, predict, calculate loss, backpropagate and update parameters. Validation measures progress without updating weights.",
+  "Count optimizer updates over several epochs",
+  "5 batches × 3 epochs → 15; 4 × 0 → 0",
+  "Overfit a tiny subset for a few steps and check whether loss falls.",
+  "Save a training history with a loss per epoch.",
+  "Why should validation avoid parameter updates?",
+  "Count one update per batch without accumulation."
+ ],
+ [
+  "Optimization",
+  "Learning rates and momentum",
+  "SGD follows a gradient estimate. Momentum carries direction from earlier updates. Adam adapts update scales per parameter. Compare optimizers under a fixed budget.",
+  "Compute one SGD update without momentum",
+  "w=2, gradient=3, rate=0.1 → 1.7; gradient=0 → 2",
+  "Compare two learning rates from the same initial weights and plot their loss curves.",
+  "Select one optimizer using validation evidence.",
+  "What pattern suggests an unstable learning rate?",
+  "Subtract the rate times the gradient."
+ ],
+ [
+  "Convolutions",
+  "Kernels and pooling",
+  "A convolution uses shared local weights across an image. Stride controls movement and padding changes output size. Pooling reduces spatial resolution.",
+  "Find the valid output width for stride one without padding",
+  "width 8, kernel 3 → 6; width 5, kernel 5 → 1",
+  "Slide a two-by-two filter across a three-by-three image and check four outputs.",
+  "Replace a dense feature layer with a small CNN.",
+  "Why does weight sharing reduce parameter count?",
+  "Count how many full windows fit."
+ ],
+ [
+  "Transfer learning",
+  "Frozen backbones",
+  "A pretrained encoder can supply reusable features. Freeze its parameters and train a small replacement head. Preserve the input normalization expected by the encoder.",
+  "Sum the parameter counts of trainable layers",
+  "frozen 100, trainable 20 and 5 → 25; all frozen → 0",
+  "Inspect requires_grad flags before and after freezing. Use a tiny local model if weights are unavailable.",
+  "Compare the trainable head and the original classifier.",
+  "When would unfreezing the last block be useful?",
+  "Ignore tensors whose gradients are disabled."
+ ],
+ [
+  "Evaluation and saving",
+  "Inference and checkpoints",
+  "Evaluation mode changes layers such as dropout. Inference mode avoids gradient bookkeeping. Save the best validation checkpoint with its class labels.",
+  "Select the earliest epoch with highest validation accuracy",
+  "[0.7,0.9,0.8] → 2; [0.8,0.8] → 1",
+  "Reload your own checkpoint and verify predictions on two held-out images.",
+  "Package weights, class names and inference instructions.",
+  "Why can a model behave differently after switching to eval mode?",
+  "Find the first maximum and use one-based epoch numbers."
+ ],
+ [
+  "Review · Classification",
+  "Per-class performance",
+  "A class-level result reveals which categories are difficult. Pair scores with representative mistakes and describe data limitations before making a claim.",
+  "Calculate per-class recall from a confusion matrix",
+  "[[8,2],[1,9]] → 0.8,0.9; identity → 1,1",
+  "Review two misclassified images and complete the weekly assessment.",
+  "Deliver the deep learning classifier with a reproducible demo.",
+  "Which class has more misses and what examples explain them?",
+  "Divide the diagonal by the respective row total."
+ ],
+ [
+  "Text preparation",
+  "Normalization and token boundaries",
+  "Normalization controls which spellings count as the same word. Lowercasing helps simple matching but stripping punctuation can destroy terms such as C++.",
+  "Lowercase and collapse repeated whitespace",
+  "“ AI   Lab ” → “ai lab”; “C++  JOB” → “c++ job”",
+  "Compare five original titles with normalized versions and identify one risky transformation.",
+  "Collect a small corpus of public or synthetic opportunity descriptions.",
+  "Why can removing every symbol damage technical terms?",
+  "Split on whitespace and join with one space."
+ ],
+ [
+  "Bag of words",
+  "Vocabulary and counts",
+  "A bag-of-words vector counts occurrences in a fixed vocabulary. It ignores word order. Use the same training vocabulary for later texts.",
+  "Count terms in the order ai, intern, data",
+  "“ai ai intern” → [2,1,0]; “data lab” → [0,0,1]",
+  "Encode three titles and show two different phrases that produce the same counts.",
+  "Build a keyword representation for your corpus.",
+  "Which meaning is lost when order is discarded?",
+  "Initialize one count per vocabulary term."
+ ],
+ [
+  "TF-IDF",
+  "Document frequency",
+  "TF-IDF gives less weight to terms occurring in many documents. Fit the vocabulary and inverse document frequencies on the reference corpus only.",
+  "Count how many documents contain the word ai",
+  "“ai ai”, “data”, “ai lab” → 2; “ml” → 0",
+  "Compare keyword counts and TF-IDF rankings on the same query.",
+  "Save a lexical search baseline for opportunity titles.",
+  "Why is a term present in every document less informative?",
+  "Count each matching document once."
+ ],
+ [
+  "Word embeddings",
+  "Cosine similarity",
+  "An embedding maps meaning to a dense vector. Cosine similarity compares directions independently of length. Zero vectors require special handling.",
+  "Compute cosine similarity for two nonzero vectors",
+  "[1,0] vs [2,0] → 1; [1,0] vs [0,1] → 0",
+  "Compare a paraphrase and an unrelated sentence against the same query. Log the ranking.",
+  "Build a tiny semantic match table for skills.",
+  "How does cosine handle two vectors of different lengths?",
+  "Divide the dot product by the product of the norms."
+ ],
+ [
+  "Tokenization",
+  "Subwords and truncation",
+  "A tokenizer maps text into token IDs, often using word fragments. Special tokens also use context space. Truncation may remove a deadline at the end of a listing.",
+  "Keep the first n token IDs and report the dropped count",
+  "[3,7,9,2], n=2 → [3,7] and 2; [5], n=3 → [5] and 0",
+  "Inspect the tokens for three job titles, including one uncommon skill.",
+  "Measure a safe input length for sample descriptions.",
+  "Why is character count an unreliable token budget?",
+  "Slice at n and compare lengths."
+ ],
+ [
+  "Self-attention",
+  "Queries, keys and values",
+  "Self-attention builds queries, keys and values from the same sequence. Similarity scores become normalized weights. Each output combines values from relevant positions.",
+  "Compute a weighted attention result",
+  "weights [0.25,0.75], values [2,6] → 5; [1,0] → 2",
+  "Draw attention from the word deadline to the date in a sentence. Verify the weights sum to one.",
+  "Explain how context changes the interpretation of a skill name.",
+  "What is the difference between a key and a value?",
+  "Multiply corresponding weights and values."
+ ],
+ [
+  "Review · Transformers",
+  "Encoder, decoder and pipeline",
+  "A transformer combines attention and feed-forward layers. Encoders produce contextual features. Autoregressive decoders generate a continuation. A pipeline bundles tokenization and model inference.",
+  "Choose the top label from mock pipeline output",
+  "research 0.8, sales 0.2 → research; tech 0.9, law 0.1 → tech",
+  "Trace text to token IDs, model scores and a label. Review the weekly questions.",
+  "Compare a Hugging Face pipeline output with the lexical baseline.",
+  "Why must the tokenizer match the model?",
+  "Compare the score field of each result."
+ ]
+]
