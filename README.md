@@ -13,6 +13,10 @@ Rainmeter is **not required**: this app creates its own desktop windows using El
 
 ## Ask GitHub Copilot to personalize it
 
+First double-click **Plan-My-Study.bat** (Node.js required). Choose **7–365 days**, **30–480 minutes per day**, your start date, domain, background, interests and syllabus topics in prerequisite order. It creates a dated daily schedule, five session budgets that total your chosen daily time, weekly assessment days, practice/buffer days and a final project review. Files are saved under `personal-plan/` and excluded from Git.
+
+Open the generated `copilot-request-*.txt` in Copilot Agent. Ask it to turn the pacing draft into specific lessons and integrate your chosen duration into the widgets. The planner itself does **not** change the app's 90-day curriculum or certify that any subject can be mastered in the selected time. A short time budget may require a narrower goal; Copilot must discuss that before building. Re-running the planner creates a new file instead of overwriting earlier schedules.
+
 Open the extracted folder in VS Code with GitHub Copilot, use Agent mode, and paste:
 
 > Read .github/copilot-instructions.md. Customize this project for my domain. First ask me for my domain, goal, current knowledge, interests, study minutes per day, start date and desired duration. Create a specific curriculum with daily exercises, free resources, projects and assessments. Install required dependencies for my computer, build and open the widgets. Use a separate app identity and profile so my existing desktop setup is unaffected. Explain any installation approvals I need to complete.

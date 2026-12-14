@@ -1,4 +1,5 @@
 node_modules/
+personal-plan/
 dist/
 release*/
 *.lnk
