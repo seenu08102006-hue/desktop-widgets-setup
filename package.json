@@ -6,6 +6,10 @@
   "author": "Study Desk",
   "main": "dist/main/desktop/main.js",
   "scripts": {
+    "prebuild": "node scripts/prepare-icon.cjs",
+    "plan": "node scripts/plan.cjs",
+    "pack:mac": "npm run build && electron-builder --mac dir",
+    "pack:linux": "npm run build && electron-builder --linux dir",
     "dev": "npm run build && electron .",
     "start": "electron .",
     "build": "tsc -p tsconfig.json && vite build --configLoader native && tsc -p desktop/tsconfig.json && node mobile/bundle.mjs",

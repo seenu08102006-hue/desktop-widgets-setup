@@ -4,12 +4,18 @@ A Windows desktop study application with eight movable widget windows, daily tas
 
 ## Easy setup
 
+### Windows, macOS and Linux
+
+Windows: use **Setup-Windows.bat**. macOS or Linux desktop: install Node.js LTS from https://nodejs.org, open a terminal in this folder and run **`sh Setup-Unix.sh`**. To prepare your custom timetable on any of these platforms, run **`npm run plan`**. Setup never needs you to disable antivirus or the Electron sandbox. macOS/Linux paths are implemented but **not yet tested on those operating systems**; window transparency, tray integration and desktop placement vary by environment. Linux needs a graphical desktop, not a headless server. Native Android/iOS and every other OS are not supported.
+
+Read [SECURITY.md](SECURITY.md) before installation. No virus-free or attack-proof guarantee is possible. There is no signed, independently audited release currently.
+
 1. On GitHub choose **Code → Download ZIP** and extract it into a new folder.
 2. Double-click **Setup-Windows.bat**. Internet is needed for the first setup. If Node.js is missing, setup uses Windows Package Manager to install Node LTS; approve Windows prompts when requested. If winget is unavailable, install Node.js LTS from https://nodejs.org and run setup again.
 3. Setup downloads the app dependencies, builds the desktop app and opens the widgets. Keep this folder. Run the same setup file to launch it again (it rebuilds).
 4. Open the Settings gear to choose your start date, arrange/show windows and export a backup. Study data is local; it is not synced through GitHub.
 
-Rainmeter is **not required**: this app creates its own desktop windows using Electron. Windows 11 is the intended platform. Other operating systems and hardware configurations have not been validated.
+Rainmeter is **not required**: this app creates its own desktop windows using Electron. Windows 11 is the original platform; macOS and Linux setup is available but awaits device validation.
 
 ## Ask GitHub Copilot to personalize it
 

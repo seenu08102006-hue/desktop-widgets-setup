@@ -15,7 +15,7 @@ const restoreCheck=process.argv.includes('--restore-check')
 const here=app.getAppPath()
 const root=path.join(here,'dist/ui/index.html')
 const phone=new PhoneLink(()=>fs.readFileSync(path.join(here,'dist/mobile/index.html')),()=>snapshot(s))
-const icon=path.join(here,'assets/desk.ico')
+const icon=path.join(here,'assets',process.platform==='win32'?'desk.ico':'desk.png')
 const name='Community Study Desk'
 app.setName(name)
 app.setAppUserModelId('local.study.community')
@@ -70,7 +70,7 @@ function show(id:Panel,foreground=true){
  const widget=widgets.includes(id)
  const w=new BrowserWindow({...bounds(id),title:name+' · '+titles[id],icon,show:false,transparent:true,frame:false,
   backgroundColor:'#00000000',resizable:true,minWidth:widget?265:410,minHeight:215,maximizable:false,fullscreenable:false,
-  skipTaskbar:widget,hasShadow:true,alwaysOnTop:s.top||s.pins.includes(id),webPreferences:{
+  skipTaskbar:process.platform==='win32'&&widget,hasShadow:true,alwaysOnTop:s.top||s.pins.includes(id),webPreferences:{
     preload:path.join(__dirname,'preload.js'),sandbox:true,contextIsolation:true,nodeIntegration:false,webSecurity:true,devTools:false,webviewTag:false,backgroundThrottling:true}})
  wins.set(id,w)
  w.on('page-title-updated',e=>e.preventDefault())
@@ -111,6 +111,7 @@ function signInLink(){
  return path.join(app.getPath('appData'),'Microsoft','Windows','Start Menu','Programs','Startup','Community Study Desk.lnk')
 }
 function startupActive(){
+ if(process.platform!=='win32')return false
  const link=signInLink()
  if(!fs.existsSync(link))return false
  const current=shell.readShortcutLink(link)
@@ -119,6 +120,7 @@ function startupActive(){
 }
 function setLogin(value:boolean){
  if(test)return
+ if(process.platform!=='win32')throw Error('Automatic login setup is Windows-only. Use your operating system login-item settings for a packaged app.')
  const link=signInLink()
  if(fs.existsSync(link)&&!startupActive()){
   const other=shell.readShortcutLink(link)
@@ -132,9 +134,9 @@ function setLogin(value:boolean){
   if(!ok||!startupActive())throw Error('Windows could not save the study shortcut.')
  }else if(startupActive())fs.unlinkSync(link)
  // Remove only the previous version's named entry to avoid duplicate starts.
- app.setLoginItemSettings({openAtLogin:false,path:process.execPath,args:app.isPackaged?[]:[here],name:'AIStudyDesk'})
+ app.setLoginItemSettings({openAtLogin:false,path:process.execPath,args:app.isPackaged?[]:[here],name:'CommunityStudyDesk'})
  startup=startupActive()
- if(value&&!s.initialized)adopt()
+ if(value&&!s.initialized){s.initialized=true;persist()}
  tell(startup?'Start at Windows sign-in enabled.':'Start at Windows sign-in disabled.')
 }
 function adopt(){
@@ -192,7 +194,7 @@ async function act(id:Panel,a:string,p:any){
  case 'all':widgets.forEach(k=>show(k,false));break
  case 'restart':demand(id==='settings'&&!test);app.relaunch({args:app.isPackaged?[]:[here]});app.quit();return
  case 'room':demand(['lesson','lab','day','week','assistant'].includes(p));s.tab=p;show('lesson');break
- case 'ollamaSetup':demand(id==='lesson');await shell.openExternal('https://ollama.com/download/windows');return
+ case 'ollamaSetup':demand(id==='lesson');await shell.openExternal('https://ollama.com/download');return
  case 'pin':demand(widgets.includes(id));s.pins=s.pins.includes(id)?s.pins.filter(v=>v!==id):[...s.pins,id];w.setAlwaysOnTop(s.top||s.pins.includes(id));break
  case 'select':demand(int(p,1,90));select(p);break
  case 'resumeDay':select(unlock(s));break
@@ -330,8 +332,8 @@ function boot(){
  if(!test&&!s.frozen)s.day=unlock(s)
  startup=!test&&startupActive()
  if(!test){
-  tray=new Tray(nativeImage.createFromPath(icon).resize({width:24,height:24}))
-  tray.setToolTip(name);tray.on('double-click',()=>show('settings'))
+  try{tray=new Tray(nativeImage.createFromPath(icon).resize({width:24,height:24}));tray.setToolTip(name);tray.on('double-click',()=>show('settings'))}catch{tray=undefined}
+  if(process.platform!=='win32')Menu.setApplicationMenu(Menu.buildFromTemplate([{label:'Study Desk',submenu:[{label:'Settings',click:()=>show('settings')},{label:'Show widgets',click:()=>widgets.forEach(id=>show(id,false))},{role:'quit'}]}]))
   try{if(process.argv.includes('--enable-login')&&!s.initialized)setLogin(true)}catch(err){dialog.showErrorBox('Study Desk startup',String(err))}
  }
  for(const id of widgets)if(!s.hidden.includes(id))show(id,false)
