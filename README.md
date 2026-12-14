@@ -1,6 +1,6 @@
 # Desktop Study Widgets
 
-A Windows desktop study application with eight movable widget windows, daily tasks, timers, notes, resources, projects and progress. The included starting curriculum is AI Engineering: 90 days with five daily sessions totaling three hours.
+A Windows desktop study application with eight movable widget windows, daily tasks, timers, notes, resources, projects and progress.
 
 ## Easy setup
 
